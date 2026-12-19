@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Instructions for deleting your Unveil Zim account and personal data.">
+    <title>Unveil Zim – Data Deletion Instructions</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 35px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        h1 {
+            color: #222;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        a {
+            color: #8b5cf6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .email-button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 22px;
+            background: #8b5cf6;
+            color: #ffffff;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .email-button:hover {
+            background: #7543d6;
+            text-decoration: none;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>Unveil Zim – Data Deletion Instructions</h1>
+
+        <p>
+            If you would like to delete your Unveil Zim account and personal data,
+            please email
+            <a href="mailto:terrytech101@gmail.com">
+                terrytech101@gmail.com
+            </a>
+            using the email address associated with your account.
+        </p>
+
+        <p>
+            Please include <strong>"Account Deletion Request"</strong>
+            in the subject line.
+        </p>
+
+        <p>
+            We will verify your request and process the deletion of your
+            account and associated personal data, except for information
+            we are legally required to retain.
+        </p>
+
+        <a class="email-button"
+           href="mailto:terrytech101@gmail.com?subject=Account%20Deletion%20Request">
+            Request Account Deletion
+        </a>
+
+        <div class="footer">
+            &copy; 2026 Unveil Zim. All rights reserved.
+        </div>
+    </main>
+
+</body>
+</html>
